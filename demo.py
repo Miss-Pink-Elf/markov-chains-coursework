@@ -88,5 +88,7 @@ if __name__ == "__main__":
 
     gamma_A_star = log_norm(A_star)
 
+    print_matrix(A, "A (исходная, класс VI)")
+
     print(f"\nγ(A*) = {gamma_A_star:.6f}  (теория: -β_* = {-beta_star:.6f})")
     print(f"β_* = -γ(A*) = {-gamma_A_star:.6f}")

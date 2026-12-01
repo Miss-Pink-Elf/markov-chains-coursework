@@ -195,10 +195,10 @@ def example_class6(lam=1.0, mu=4.0, beta_cat=0.5, S=5):
         A[j + 1, j] = lam
 
     for j in range(1, S + 1):
-        A[j - 1, j] = mu
+        A[j - 1, j] += mu
 
     for j in range(1, S + 1):
-        A[0, j] = beta_cat
+        A[0, j] += beta_cat
 
     for i in range(n):
         A[i, i] = -np.sum(A[:, i])
