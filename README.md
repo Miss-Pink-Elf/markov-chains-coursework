@@ -12,3 +12,8 @@
 pip install -r requirements.txt
 python demo.py
 ```
+
+## Запуск тестов
+```commandline
+python -m pytest tests/ -v
+```
